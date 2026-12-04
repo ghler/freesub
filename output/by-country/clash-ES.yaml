@@ -6,40 +6,54 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - xiaohe
   server: 5.188.181.201
+  port: 9037
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: TN2YqghxeFDKZfLU
+- name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
+  server: 5.188.181.201
+  port: 9029
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: dU3DSNS8wYPXzEKw
+- name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
+  server: 5.188.181.201
+  port: 9001
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: UkXRsXvR6buDMG2Y
+- name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
+  server: 5.188.181.201
+  port: 9005
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+- name: 🇪🇸 西班牙 (Spain) 05 - xiaohe
+  server: 5.188.181.201
   port: 9031
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: BwcAUZk8hUFAkDGN
-- name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
-  server: 5.188.181.201
-  port: 9040
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
-- name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
-  server: 108.181.121.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
+- name: 🇪🇸 西班牙 (Spain) 06 - xiaohe
   server: 108.181.121.178
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 05 - xiaohe
-  server: 5.188.181.201
-  port: 9019
+- name: 🇪🇸 西班牙 (Spain) 07 - xiaohe
+  server: 108.181.121.170
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-- name: 🇪🇸 西班牙 (Spain) 06 - xiaohe
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 08 - xiaohe
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -50,19 +64,20 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 07 - xiaohe
-  server: 196.242.3.9
-  port: 443
+  client-fingerprint: safari
+- name: 🇪🇸 西班牙 (Spain) 09 - xiaohe
+  server: 179.255.176.26
+  port: 20113
   udp: true
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
+    public-key: zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY
+    short-id: fcfff30694e4a94b
+  servername: betmenvpn.store
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,6 +90,8 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 05 - xiaohe
   - 🇪🇸 西班牙 (Spain) 06 - xiaohe
   - 🇪🇸 西班牙 (Spain) 07 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 08 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,5 +104,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 05 - xiaohe
   - 🇪🇸 西班牙 (Spain) 06 - xiaohe
   - 🇪🇸 西班牙 (Spain) 07 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 08 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 09 - xiaohe
 rules:
 - MATCH,PROXIES
