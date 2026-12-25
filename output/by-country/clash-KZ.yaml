@@ -5,31 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
-  server: 38.180.207.237
-  port: 443
+  server: 94.183.203.83
+  port: 28444
   udp: true
   type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 4c018719-1e11-4611-85e2-be014c49c0e1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
-    short-id: c47eebaddf019503
-  servername: kz2.nfnpx.online
+    public-key: BDpZhErZ7BIBKFvDtTkDeSt8WeIlNPWdN2Z5V8xlpEU
+    short-id: 373928dc545b3236
+  servername: www.cloudflare.com
   client-fingerprint: firefox
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
-  server: 3h-kazakhstan1.09vpn.com
-  port: 8443
+  server: 5.180.52.135
+  port: 443
   udp: true
   type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  flow: xtls-rprx-vision
   tls: true
-  servername: 3h-kazakhstan1.09vpn.com
+  servername: kz1.yndx-game.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless/
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
