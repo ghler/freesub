@@ -12,16 +12,12 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe
-  server: 158.173.196.72
-  port: 1270
+  server: 158.173.196.73
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇩 摩尔多瓦 (Moldova) 03 - xiaohe
   server: 158.173.196.71
   port: 52014
@@ -49,12 +45,16 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe
-  server: 158.173.196.73
-  port: 19999
+  server: 158.173.196.72
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe
   server: 158.173.196.70
   port: 11371
@@ -78,18 +78,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe
-  server: pilot.shtora-vpn.com
-  port: 7443
+  server: 158.173.196.81
+  port: 1270
   udp: true
-  type: vless
-  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ
-    short-id: 49ca80eadf19f50d
-  servername: pilot.shtora-vpn.com
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
